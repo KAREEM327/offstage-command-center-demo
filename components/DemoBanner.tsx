@@ -36,24 +36,6 @@ export default function DemoBanner() {
           {' '}— all AI features are fully functional.
         </span>
       </span>
-      <a
-        href="https://offstage.ai"
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{
-          color: '#00D4FF',
-          textDecoration: 'none',
-          border: '1px solid rgba(0,212,255,0.35)',
-          padding: '5px 14px',
-          borderRadius: '4px',
-          fontWeight: 600,
-          fontSize: '12px',
-          transition: 'all 0.15s ease',
-          whiteSpace: 'nowrap',
-        }}
-      >
-        Get Your Own →
-      </a>
     </div>
   );
 }
